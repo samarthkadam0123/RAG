@@ -1,0 +1,62 @@
+[
+  {
+    "question": "How many annual PTO days do full-time employees receive and what is the carryover limit?",
+    "ground_truth": "Full-time employees receive 20 days (160 hours) of annual PTO per calendar year and may carry over up to 5 unused PTO days into the next calendar year.",
+    "user_role": "employee",
+    "expected_source": "leave_policy.md"
+  },
+  {
+    "question": "How much advance notice is required for a PTO request longer than 3 consecutive business days?",
+    "ground_truth": "Requests exceeding 3 consecutive business days require at least 2 weeks (10 business days) advance notice in the HR portal.",
+    "user_role": "employee",
+    "expected_source": "leave_policy.md"
+  },
+  {
+    "question": "How many weeks of paid parental leave are available for primary and secondary caregivers?",
+    "ground_truth": "Primary caregivers receive 16 weeks of 100% paid leave and secondary caregivers receive 8 weeks of 100% paid leave, which must be taken within 12 months of the qualifying event.",
+    "user_role": "employee",
+    "expected_source": "leave_policy.md"
+  },
+  {
+    "question": "When is medical documentation required for sick leave?",
+    "ground_truth": "Absences of 3 or more consecutive workdays require a licensed healthcare provider's fit-for-duty or medical note submitted confidentially to HR.",
+    "user_role": "employee",
+    "expected_source": "leave_policy.md"
+  },
+  {
+    "question": "What are the minimum password length and MFA requirements for corporate accounts?",
+    "ground_truth": "Standard user passwords must be at least 14 characters long, and phishing-resistant MFA (FIDO2 hardware security key or approved TOTP authenticator app) is mandatory while SMS-based OTP is prohibited.",
+    "user_role": "employee",
+    "expected_source": "it_security_policy.md"
+  },
+  {
+    "question": "How often must privileged account credentials be rotated?",
+    "ground_truth": "Administrators and engineers with production or IAM root access must rotate privileged credentials every 90 days.",
+    "user_role": "employee",
+    "expected_source": "it_security_policy.md"
+  },
+  {
+    "question": "Within what timeframe must suspected security incidents be reported and to whom?",
+    "ground_truth": "Suspected or confirmed security incidents must be reported within 1 hour of discovery to security@acme-corp.example or via the #sec-incident hotline.",
+    "user_role": "employee",
+    "expected_source": "it_security_policy.md"
+  },
+  {
+    "question": "What is the target STI annual bonus percentage for C-Suite executives versus Vice Presidents?",
+    "ground_truth": "C-Suite executives have a target STI bonus of 60% to 75% of base salary, while Vice Presidents have a target STI bonus of 40% to 50% of base salary, weighted 60% on ARR growth and 40% on Adjusted EBITDA margin.",
+    "user_role": "hr",
+    "expected_source": "exec_compensation.md"
+  },
+  {
+    "question": "What is the vesting schedule for executive LTI RSU grants?",
+    "ground_truth": "LTI RSU awards follow a 4-year vesting schedule with a 1-year 25% cliff, followed by equal quarterly vesting (6.25% per quarter) over the remaining 36 months.",
+    "user_role": "exec",
+    "expected_source": "exec_compensation.md"
+  },
+  {
+    "question": "What severance benefits apply under a double-trigger Change-in-Control termination?",
+    "ground_truth": "Under a double-trigger Change-in-Control within 12 months, executives receive 18 months of base salary, 1.5x target STI bonus, and 100% immediate accelerated vesting of all unvested LTI RSU awards.",
+    "user_role": "exec",
+    "expected_source": "exec_compensation.md"
+  }
+]

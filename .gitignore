@@ -1,0 +1,25 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Local databases & record managers
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+
+# Docker volumes & runtime data
+volumes/
+logs/
+.DS_Store
+Thumbs.db
